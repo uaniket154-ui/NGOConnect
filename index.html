@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NGOConnect | Discover NGOs & Make a Difference</title>
+
+    <meta name="description"
+        content="NGOConnect helps people discover trusted NGOs, explore their causes and donate through official NGO donation channels.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo" onclick="goHome()">
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-hands-holding-child"></i>
+                </span>
+
+                <span>
+                    NGO<span class="logo-highlight">Connect</span>
+                </span>
+
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="#home">Home</a>
+                <a href="#ngos">Explore NGOs</a>
+                <a href="#causes">Causes</a>
+                <a href="#about">About</a>
+
+            </nav>
+
+            <button class="nav-donate" onclick="scrollToNGOs()">
+                Find an NGO
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button class="mobile-menu" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+        <div class="mobile-nav" id="mobileNav">
+
+            <a href="#home" onclick="closeMobileMenu()">Home</a>
+            <a href="#ngos" onclick="closeMobileMenu()">Explore NGOs</a>
+            <a href="#causes" onclick="closeMobileMenu()">Causes</a>
+            <a href="#about" onclick="closeMobileMenu()">About</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-background-shape shape-one"></div>
+            <div class="hero-background-shape shape-two"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        Connecting people with meaningful causes
+                    </div>
+
+                    <h1>
+                        Small actions.
+                        <span>Big impact.</span>
+                    </h1>
+
+                    <p>
+                        Discover trusted NGOs working across India.
+                        Learn about their causes and support them through
+                        their official donation channels.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="primary-button" onclick="scrollToNGOs()">
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <button class="secondary-button" onclick="scrollToCauses()">
+                            Explore Causes
+                        </button>
+
+                    </div>
+
+                    <div class="hero-trust">
+
+                        <div class="trust-item">
+                            <i class="fa-solid fa-shield-heart"></i>
+                            <span>Official donation links</span>
+                        </div>
+
+                        <div class="trust-item">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                            <span>Verified information</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual">
+
+                    <div class="hero-card main-impact-card">
+
+                        <div class="impact-card-top">
+
+                            <div class="impact-icon">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+
+                            <span>Make an impact</span>
+
+                        </div>
+
+                        <h3>
+                            Your support can help
+                            create meaningful change.
+                        </h3>
+
+                        <div class="impact-progress">
+
+                            <div class="progress-label">
+                                <span>Community support</span>
+                                <strong>Growing</strong>
+                            </div>
+
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="impact-footer">
+
+                            <div>
+                                <strong>India</strong>
+                                <span>Focus</span>
+                            </div>
+
+                            <div>
+                                <strong>Many</strong>
+                                <span>Causes</span>
+                            </div>
+
+                            <div>
+                                <strong>1 Goal</strong>
+                                <span>Impact</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-card-one">
+
+                        <div class="floating-icon orange">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+
+                        <div>
+                            <strong>Education</strong>
+                            <span>Support learning</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-card-two">
+
+                        <div class="floating-icon green">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+
+                        <div>
+                            <strong>Community</strong>
+                            <span>Build stronger lives</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats-section">
+
+            <div class="container stats-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-building-ngo"></i>
+                    </div>
+
+                    <div>
+                        <strong>4+</strong>
+                        <span>Featured NGOs</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <div>
+                        <strong>5+</strong>
+                        <span>Social causes</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-link"></i>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <span>Official donation links</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div>
+                        <strong>1</strong>
+                        <span>Goal — create impact</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= NGO SECTION ================= -->
+
+        <section class="ngo-section" id="ngos">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            DISCOVER & SUPPORT
+                        </span>
+
+                        <h2>
+                            Explore NGOs making a difference
+                        </h2>
+
+                        <p>
+                            Learn about organizations and visit their
+                            official donation pages to support their work.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="search-panel">
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search NGOs, causes or locations..."
+                            oninput="filterNGOs()">
+
+                    </div>
+
+
+                    <div class="filter-buttons">
+
+                        <button class="filter-button active"
+                            onclick="setFilter('all', this)">
+                            All
+                        </button>
+
+                        <button class="filter-button"
+                            onclick="setFilter('education', this)">
+                            Education
+                        </button>
+
+                        <button class="filter-button"
+                            onclick="setFilter('children', this)">
+                            Children
+                        </button>
+
+                        <button class="filter-button"
+                            onclick="setFilter('health', this)">
+                            Health
+                        </button>
+
+                        <button class="filter-button"
+                            onclick="setFilter('community', this)">
+                            Community
+                        </button>
+
+                        <button class="filter-button"
+                            onclick="setFilter('food', this)">
+                            Food
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ngo-grid" id="ngoGrid"></div>
+
+
+                <div class="no-results" id="noResults">
+
+                    <div class="no-results-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+
+                    <h3>No NGOs found</h3>
+
+                    <p>
+                        Try another NGO name, location or cause.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CAUSES ================= -->
+
+        <section class="causes-section" id="causes">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">
+                        MAKE A DIFFERENCE
+                    </span>
+
+                    <h2>
+                        Choose a cause close to your heart
+                    </h2>
+
+                    <p>
+                        Different causes need different kinds of support.
+                        Find an area where you would like to contribute.
+                    </p>
+
+                </div>
+
+
+                <div class="cause-grid">
+
+                    <div class="cause-card cause-purple"
+                        onclick="filterByCause('education')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
+
+                        <h3>Education</h3>
+
+                        <p>
+                            Support access to education and learning
+                            opportunities.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="cause-card cause-orange"
+                        onclick="filterByCause('children')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-child-reaching"></i>
+                        </div>
+
+                        <h3>Children</h3>
+
+                        <p>
+                            Support children's rights, safety,
+                            health and development.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="cause-card cause-green"
+                        onclick="filterByCause('health')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+
+                        <h3>Healthcare</h3>
+
+                        <p>
+                            Help communities access healthcare
+                            and essential services.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="cause-card cause-blue"
+                        onclick="filterByCause('food')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-bowl-food"></i>
+                        </div>
+
+                        <h3>Food & Nutrition</h3>
+
+                        <p>
+                            Support food security and nutritional
+                            programmes.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="cause-card cause-pink"
+                        onclick="filterByCause('community')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+
+                        <h3>Community</h3>
+
+                        <p>
+                            Help communities become stronger,
+                            safer and more sustainable.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="cause-card cause-teal"
+                        onclick="filterByCause('community')">
+
+                        <div class="cause-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+
+                        <h3>Development</h3>
+
+                        <p>
+                            Support sustainable rural and
+                            community development.
+                        </p>
+
+                        <span>
+                            Explore NGOs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <span class="section-label">
+                        HOW IT WORKS
+                    </span>
+
+                    <h2>
+                        Give with confidence
+                    </h2>
+
+                    <p>
+                        NGOConnect helps you discover organizations,
+                        understand their work and reach their official
+                        donation channels.
+                    </p>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <div class="step-card">
+
+                        <div class="step-number">01</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+
+                        <h3>Discover</h3>
+
+                        <p>
+                            Search NGOs by name, location or social cause.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <div class="step-number">02</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+
+                        <h3>Learn</h3>
+
+                        <p>
+                            Read the NGO's mission, focus areas and impact.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <div class="step-number">03</div>
+
+                        <div class="step-icon">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+
+                        <h3>Support</h3>
+
+                        <p>
+                            Use the NGO's official donation channel
+                            to contribute.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about-section" id="about">
+
+            <div class="container about-container">
+
+                <div class="about-visual">
+
+                    <div class="about-main-card">
+
+                        <div class="about-big-icon">
+                            <i class="fa-solid fa-hands-holding-circle"></i>
+                        </div>
+
+                        <span>NGOConnect</span>
+
+                        <h3>
+                            Technology for
+                            social good.
+                        </h3>
+
+                    </div>
+
+                    <div class="about-mini-card">
+
+                        <i class="fa-solid fa-check-circle"></i>
+
+                        <span>
+                            Official donation channels
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <span class="section-label">
+                        ABOUT THE PROJECT
+                    </span>
+
+                    <h2>
+                        Building a better digital presence
+                        for NGOs.
+                    </h2>
+
+                    <p>
+                        NGOConnect is a digital platform concept designed
+                        to make it easier for people to discover NGOs,
+                        understand their work and connect with their
+                        official donation channels.
+                    </p>
+
+                    <p>
+                        The project demonstrates how a professional,
+                        accessible and informative website can help
+                        non-profit organizations improve their digital
+                        presence and reach more supporters.
+                    </p>
+
+
+                    <div class="about-features">
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Professional NGO profiles</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Search and category filtering</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Official donation links</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Responsive design</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= PROFILE MODAL ================= -->
+
+    <div class="modal-overlay" id="profileModal">
+
+        <div class="profile-modal">
+
+            <button class="modal-close" onclick="closeProfile()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="profileContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-hands-holding-child"></i>
+                    </span>
+
+                    NGO<span class="logo-highlight">Connect</span>
+
+                </a>
+
+                <p>
+                    Connecting people with organizations
+                    working for social good.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="#ngos">NGOs</a>
+                <a href="#causes">Causes</a>
+                <a href="#about">About Project</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Important</h4>
+
+                <a href="#ngos">Find an NGO</a>
+                <a href="#causes">Find a Cause</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Project</h4>
+
+                <p>
+                    Website and Digital Presence
+                    Development for NGOs
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-inner">
+
+                <span>
+                    © 2026 NGOConnect. CET Project.
+                </span>
+
+                <span>
+                    Built for social impact.
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
